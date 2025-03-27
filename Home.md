@@ -61,7 +61,7 @@ public async Task ExampleAsync()
 * **[Usage](Usage):** Learn how to use the `AsyncLock` and other locking primitives.
 * **[Advanced Usage](Advanced-Usage):** Explore advanced locking scenarios and techniques.
 * **[Contributing](Contributing):** Find out how to contribute to the project.
-* **[API Reference](API-Reference):** Detailed documentation for all classes and interfaces. (If applicable)
+* **[API Reference](API-Reference):** Detailed documentation for all classes and interfaces.
 * **[[Issues](https://github.com/ulfbou/Async.Locks/issues)](https://github.com/ulfbou/Async.Locks/issues):** Report bugs and request features.
 * **[[Pull Requests](https://github.com/ulfbou/Async.Locks/pulls)](https://github.com/ulfbou/Async.Locks/pulls):** Contribute code changes.
 
