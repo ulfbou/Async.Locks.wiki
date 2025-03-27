@@ -1,4 +1,3 @@
-```markdown
 # Getting Started with Async.Locks
 
 Welcome to the Getting Started guide for `Async.Locks`! This page will walk you through the installation process and introduce you to the library's basic usage.
@@ -123,4 +122,3 @@ public async Task HelloAsyncLocksExampleAsync()
 * Without the lock, the counter value would be unpredictable due to race conditions.
 
 This example demonstrates how `AsyncLock` can be used to protect shared resources in asynchronous scenarios. For more advanced usage, please refer to the [Usage](Usage) and [Advanced Usage](Advanced-Usage) pages.
-```
