@@ -10,7 +10,7 @@
     * Complex scenarios and techniques.
 * **[Contributing](Contributing)**
     * Guidelines for contributing to the project.
-* **[API Reference](API Reference)**
+* **[API Reference](API-Reference)**
     * **[IAsyncLock](API-Reference-IAsyncLock)**
         * Asynchronous lock interface.
     * **[AsyncLock](API-Reference-AsyncLock)**
