@@ -90,4 +90,4 @@ public async Task ReleaseLockAsync(IAsyncLock asyncLock)
 
 * [AsyncLock](API-Reference-AsyncLock)
 * [AsyncLockBase](API-Reference-AsyncLockBase)
-* [AsyncLockReleaser<TLock>](API-Reference-AsyncLockReleaser-TLock)
+* [AsyncLockReleaser<TLock>](API-Reference-AsyncLockReleaser)
